@@ -1,0 +1,139 @@
+{
+  "phase": "Phase 1 - Proof of Concept",
+  "overallProgress": 62,
+  "tracks": [
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "purpose": "Provision secure execution/runtime environment for model workflows.",
+      "completion": 70,
+      "currentMilestone": "Automated deployment baseline",
+      "targetCompletion": "2026-04-05"
+    },
+    {
+      "id": "knowledge",
+      "name": "Knowledge",
+      "purpose": "Build knowledge graph and retrieval pipeline for material intelligence.",
+      "completion": 57,
+      "currentMilestone": "RAG evaluation benchmark",
+      "targetCompletion": "2026-04-20"
+    },
+    {
+      "id": "dataset",
+      "name": "Dataset",
+      "purpose": "Create and validate phase-1 datasets for Model A and Model B workflows.",
+      "completion": 60,
+      "currentMilestone": "Dataset snapshot v0.7 QA",
+      "targetCompletion": "2026-04-15",
+      "lead": "Christhiam"
+    }
+  ],
+  "models": [
+    {
+      "id": "model-a",
+      "name": "Model A (Material Selector)",
+      "status": "Testing",
+      "lastUpdated": "2026-02-14"
+    },
+    {
+      "id": "model-b",
+      "name": "Model B (Virtual Simulator)",
+      "status": "In Development",
+      "lastUpdated": "2026-02-15"
+    }
+  ],
+  "workProducts": [
+    {
+      "title": "Phase 1 Infrastructure Baseline Report",
+      "type": "Reports",
+      "link": "#",
+      "updatedAt": "2026-02-10"
+    },
+    {
+      "title": "Lab Progress Deck - Sprint 4",
+      "type": "Presentations",
+      "link": "#",
+      "updatedAt": "2026-02-13"
+    },
+    {
+      "title": "Dataset Snapshot v0.7",
+      "type": "Dataset snapshots",
+      "link": "#",
+      "updatedAt": "2026-02-12"
+    },
+    {
+      "title": "Simulation Batch Result Set 03",
+      "type": "Simulation results",
+      "link": "#",
+      "updatedAt": "2026-02-14"
+    },
+    {
+      "title": "Pipeline Runtime Logs - Week 7",
+      "type": "Logs",
+      "link": "#",
+      "updatedAt": "2026-02-15"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "INF-01",
+      "trackId": "infrastructure",
+      "title": "Finalize node runtime hardening",
+      "owner": "Platform Team",
+      "description": "Apply secure headers, route isolation, and deployment checklist for hostinger.",
+      "status": "Completed",
+      "dateStarted": "2026-01-25",
+      "dateCompleted": "2026-02-05"
+    },
+    {
+      "id": "INF-02",
+      "trackId": "infrastructure",
+      "title": "Add deployment health endpoint",
+      "owner": "DevOps",
+      "description": "Expose /health endpoint and monitoring heartbeat for phase 1 stack.",
+      "status": "In Progress",
+      "dateStarted": "2026-02-08",
+      "dateCompleted": ""
+    },
+    {
+      "id": "KNW-01",
+      "trackId": "knowledge",
+      "title": "Curate materials ontology v1",
+      "owner": "Knowledge Team",
+      "description": "Normalize taxonomy for material properties and simulation variables.",
+      "status": "Completed",
+      "dateStarted": "2026-01-20",
+      "dateCompleted": "2026-02-03"
+    },
+    {
+      "id": "KNW-02",
+      "trackId": "knowledge",
+      "title": "Benchmark RAG relevance",
+      "owner": "ML Ops",
+      "description": "Run retrieval evaluation against phase 1 corpus and tune chunking strategy.",
+      "status": "In Progress",
+      "dateStarted": "2026-02-09",
+      "dateCompleted": ""
+    },
+    {
+      "id": "DAT-01",
+      "trackId": "dataset",
+      "title": "Assemble cross-source training set",
+      "owner": "Christhiam",
+      "description": "Merge simulation outputs and labeled material records into canonical schema.",
+      "status": "In Progress",
+      "dateStarted": "2026-02-06",
+      "dateCompleted": ""
+    },
+    {
+      "id": "DAT-02",
+      "trackId": "dataset",
+      "title": "Validate anomaly labels",
+      "owner": "QA Data",
+      "description": "Complete statistical QA and confirm annotation confidence thresholds.",
+      "status": "Not Started",
+      "dateStarted": "",
+      "dateCompleted": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "username": "admin",
+    "displayName": "Lab Admin",
+    "role": "admin",
+    "passwordHash": "a3ffdb3e503ed7914c78dc426c5de9f4:add5eb1eeabd099c74ad8d992d8535b219bf9939d4fb5960c9ec180f6d17b2aa1589ea5ccc0c2a79652b05602947ffca8b8e6c05066a128b62e905bdfbdf756c"
+  },
+  {
+    "username": "dev",
+    "displayName": "Platform Dev",
+    "role": "dev",
+    "passwordHash": "79920f04ac820dea20d2e8156e80ba54:1b107ee3b1179b6046e7fe454ba2618d52a65aedf3c14611fb615d9eff378862df003b0aca5fa7f4dec6c5a3e0568da8588cf79cc2d81aa334b28d1f0e54dc74"
+  },
+  {
+    "username": "viewer",
+    "displayName": "Research Viewer",
+    "role": "viewer",
+    "passwordHash": "406e3e19c307a45ef94c488de82bca2a:b5caa7efe30c3d2f376440da3a8100c3e7cfa7e72994a28c6aed9696c76de1e2ff438d20325afa1f91ad36fbe412c0bfceba0712151f5f97e66f92f8ce070494"
+  }
+]
