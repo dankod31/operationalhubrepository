@@ -120,6 +120,18 @@ Open `http://localhost:3000`.
 
 ---
 
+## Demo estática para GitHub Pages (mostrar a cliente)
+
+En la carpeta **`docs/`** hay un empaquetado estático para publicar en GitHub Pages (sin Node.js ni login real):
+
+- **Contenido:** `docs/index.html`, `docs/css/`, `docs/js/`, `docs/data/demo-data.json`
+- **Uso:** En el repo → **Settings** → **Pages** → Source: **Deploy from a branch** → Branch: `main`, folder: **/docs**
+- **URL resultante:** `https://<usuario>.github.io/operationalhub/`
+
+Instrucciones detalladas en `docs/GITHUB-PAGES.md`.
+
+---
+
 ## Hostinger Deployment (Node.js)
 1. Push this repo to GitHub.
 2. In Hostinger hPanel, create/select Node.js app.

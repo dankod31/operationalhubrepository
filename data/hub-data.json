@@ -91,9 +91,9 @@
       "title": "Add deployment health endpoint",
       "owner": "DevOps",
       "description": "Expose /health endpoint and monitoring heartbeat for phase 1 stack.",
-      "status": "In Progress",
+      "status": "Not Started",
       "dateStarted": "2026-02-08",
-      "dateCompleted": ""
+      "dateCompleted": "2026-02-16"
     },
     {
       "id": "KNW-01",
