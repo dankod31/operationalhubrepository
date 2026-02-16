@@ -1,0 +1,17 @@
+{
+  "name": "operationalhub",
+  "version": "1.0.0",
+  "description": "3i BAIRD Lab Operational Hub Phase 1",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js && node --check public/js/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
